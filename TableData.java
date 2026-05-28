@@ -16,13 +16,18 @@ public class TableData {
 
 	public TableData(String name) {
 		this.name = name;
+		this.spiele=0;
+		this.siege=0;
+		this.unentschieden=0;
+		this.niederlagen=0;
+		this.tore=0;
+		this.gegentore=0;
+		this.punkte=0;
+		
 	
 	}
 
-	public TableData(String name, int goals, int owngoals) {
-		super();
-		this.name = name;
-	}
+	
 
 	public int goaldiff() {
 		return this.tore - this.gegentore;
